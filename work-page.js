@@ -3,6 +3,12 @@
 const popularGrid = document.getElementById("project-card");
 
 const projects = [
+       {
+        name: "ClaudeCooks",
+        image: "Screenshot 2026-08-12 at 04.34.28.png",
+        live:"https://www.claudecooks.dev/",
+        code:"https://github.com/Julio1609/ChefClaude"
+    },
     {
         name: "Trip to Dubai",
         image: "Pics/trip to dubai.webp",
@@ -10,32 +16,25 @@ const projects = [
         read: true
     },
     {
-        name: "SunnyDreams Hotel",
-        image: "Screenshot 2025-11-10 at 05.10.56.png",
-        live: "https://julio1609.github.io/Hotel-frontend/",
-        code: "https://github.com/Julio1609/Hotel-frontend"
-    },
-    {
         name: "My Travel Journal App",
         image: "Screenshot 2026-04-24 at 04.10.03.png",
-        live: "https://example.com/live1",
+        live: "https://travel-journal-zeta-cyan.vercel.app/",
         code: "https://github.com/Julio1609/Travel-Journal"
         
     },
-    {
-        name: "Intercontinental Sunny Plaza",
-        image: "sunnyplaza.png",
-        live: "https://example.com/live1",
-        code: "https://github.com/project2"
-        
-    },
+  
     {
         name: "Image Gallery",
         image: "Screenshot 2025-11-10 at 05.14.29.png",
         live: "https://julio1609.github.io/image-gallery-/",
         code: "https://github.com/Julio1609/image-gallery-"
     },
-
+       {
+        name: "SunnyDreams Hotel",
+        image: "Screenshot 2025-11-10 at 05.10.56.png",
+        live: "https://julio1609.github.io/Hotel-frontend/",
+        code: "https://github.com/Julio1609/Hotel-frontend"
+    },
     {
         name: "Temperature App",
         image: "temperature.png",
@@ -63,7 +62,15 @@ const projects = [
         live: "https://julio1609.github.io/silly-story-generator/",
         code: "https://github.com/Julio1609/silly-story-generator"
         
+    },
+      {
+        name: "Intercontinental Sunny Plaza",
+        image: "sunnyplaza.png",
+        live: "https://example.com/live1",
+        code: "https://github.com/project2"
+        
     }
+ 
 ];
 
 
