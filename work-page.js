@@ -46,14 +46,14 @@ const projects = [
         name: "Interest Compound App",
         image: "Screenshot 2025-11-13 at 03.06.52.png",
         live: "https://julio1609.github.io/interest-calculator-/",
-        code: "https://github.com/project4"
+        code: "https://github.com/Julio1609/interest-calculator-"
         
     },
     {
         name: "Stopwatch App",
         image: "Screenshot 2026-04-24 at 04.00.02.png",
         live: "https://julio1609.github.io/Stopwatch/ ",
-        code: "https://github.com/project4"
+        code: "https://github.com/Julio1609/Stopwatch"
         
     },
     {
@@ -63,13 +63,7 @@ const projects = [
         code: "https://github.com/Julio1609/silly-story-generator"
         
     },
-      {
-        name: "Intercontinental Sunny Plaza",
-        image: "sunnyplaza.png",
-        live: "https://example.com/live1",
-        code: "https://github.com/project2"
-        
-    }
+
  
 ];
 
