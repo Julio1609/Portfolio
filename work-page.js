@@ -12,7 +12,7 @@ const projects = [
     {
         name: "Trip to Dubai",
         image: "Pics/trip to dubai.webp",
-        code:"https://www.nestle-cwa.com/en/ideal-milk-promotion-2023-win-trip-dubai",
+        code:"#",
         read: true
     },
     {
